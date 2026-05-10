@@ -1,0 +1,8 @@
+"ID","FactionID","DepositRate","ConsignmentRate","Name_Lang_enUS","Name_Lang_koKR","Name_Lang_frFR","Name_Lang_deDE","Name_Lang_zhCN","Name_Lang_zhTW","Name_Lang_esES","Name_Lang_esMX","Name_Lang_ruRU","Name_Lang_Reserved_09","Name_Lang_Reserved_10","Name_Lang_Reserved_11","Name_Lang_Reserved_12","Name_Lang_Reserved_13","Name_Lang_Reserved_14","Name_Lang_Reserved_15","Name_Lang_Mask"
+"1","1","5","5","Stormwind Auction House","","","","","","","","","","","","","","","","16712190"
+"2","3","5","5","Alliance Auction House","","","","","","","","","","","","","","","","16712190"
+"3","4","5","5","Darnassus Auction House","","","","","","","","","","","","","","","","16712190"
+"4","5","5","5","Undercity Auction House","","","","","","","","","","","","","","","","16712190"
+"5","6","5","5","Thunder Bluff  Auction House","","","","","","","","","","","","","","","","16712190"
+"6","2","5","5","Horde Auction House","","","","","","","","","","","","","","","","16712190"
+"7","369","25","15","Blackwater Auction House","","","","","","","","","","","","","","","","16712190"

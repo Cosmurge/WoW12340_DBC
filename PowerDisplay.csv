@@ -1,0 +1,8 @@
+"ID","ActualType","GlobalstringBaseTag","Red","Green","Blue"
+"1","0","AMMOSLOT","255","128","0"
+"41","3","POWER_TYPE_PYRITE","0","202","255"
+"61","3","POWER_TYPE_STEAM","242","242","242"
+"101","3","POWER_TYPE_HEAT","255","125","0"
+"121","3","POWER_TYPE_OOZE","193","255","0"
+"141","3","POWER_TYPE_BLOOD_POWER","188","0","255"
+"142","3","POWER_TYPE_WRATH","255","176","0"

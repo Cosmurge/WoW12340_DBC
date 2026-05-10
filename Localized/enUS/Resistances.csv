@@ -1,0 +1,8 @@
+"ID","Flags","FizzleSoundID","Name_Lang_enUS","Name_Lang_koKR","Name_Lang_frFR","Name_Lang_deDE","Name_Lang_zhCN","Name_Lang_zhTW","Name_Lang_esES","Name_Lang_esMX","Name_Lang_ruRU","Name_Lang_Reserved_09","Name_Lang_Reserved_10","Name_Lang_Reserved_11","Name_Lang_Reserved_12","Name_Lang_Reserved_13","Name_Lang_Reserved_14","Name_Lang_Reserved_15","Name_Lang_Mask"
+"0","1","0","Physical","","","","","","","","","","","","","","","","16712190"
+"1","0","1428","Holy","","","","","","","","","","","","","","","","16712190"
+"2","0","1424","Fire","","","","","","","","","","","","","","","","16712190"
+"3","0","1426","Nature","","","","","","","","","","","","","","","","16712190"
+"4","0","1425","Frost","","","","","","","","","","","","","","","","16712190"
+"5","0","1427","Shadow","","","","","","","","","","","","","","","","16712190"
+"6","0","1428","Arcane","","","","","","","","","","","","","","","","16712190"
